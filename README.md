@@ -73,56 +73,10 @@ The platform provides a modern learning experience with features like **AI-power
 | API Testing | Postman |
 | Version Control | Git & GitHub |
 
----
 
-# 🏗 Project Architecture
 
-```text
-                React Frontend
-                      │
-          REST API (HTTP Requests)
-                      │
-              Spring Boot Backend
-                      │
-        ┌─────────────┴─────────────┐
-        │                           │
-     MySQL Database          FFmpeg + HLS
-        │                           │
-        └─────────────┬─────────────┘
-                      │
-              Video Storage
-```
 
----
 
-# 📂 Project Structure
-
-```text
-ThinkTube
-│
-├── thinktube_frontend
-│   ├── src
-│   ├── components
-│   ├── pages
-│   ├── services
-│   ├── assets
-│   └── App.jsx
-│
-├── thinktube_backend
-│   ├── controller
-│   ├── service
-│   ├── repository
-│   ├── entity
-│   ├── security
-│   ├── config
-│   └── ThinkTubeApplication.java
-│
-└── uploads
-    ├── videos
-    └── thumbnails
-```
-
----
 
 # ⚙ Installation
 
@@ -171,12 +125,6 @@ npm run dev
 
 Create folders
 
-```text
-D:\thinktube_videos
-│
-├── videos
-└── thumbnails
-```
 
 Backend Configuration
 
@@ -207,46 +155,6 @@ private final String THUMB_DIR = "D:/thinktube_videos/thumbnails/";
 
 ---
 
-## Videos
-
-| Method | Endpoint |
-|----------|---------------------------|
-| POST | /api/videos/upload |
-| GET | /api/videos |
-| GET | /api/videos/{id} |
-| GET | /api/videos/user/{userId} |
-| GET | /api/videos/page?page=0&size=10 |
-| PUT | /api/videos/{id} |
-| PUT | /api/videos/view/{id} |
-| DELETE | /api/videos/delete/{id} |
-
----
-
-# 📸 Screenshots
-
-## 🏠 Home Page
-
-_Add Screenshot_
-
----
-
-## 📤 Upload Video
-
-_Add Screenshot_
-
----
-
-## ▶ Video Player
-
-_Add Screenshot_
-
----
-
-## 👤 Dashboard
-
-_Add Screenshot_
-
----
 
 # 🚀 Future Enhancements
 
@@ -271,26 +179,8 @@ _Add Screenshot_
 Java Full Stack Developer
 
 GitHub:
-https://github.com/Merajkhan747
+https://github.com/Merajkhan74
 
-LinkedIn:
-(Add Your LinkedIn Profile)
-
----
-
-# ⭐ Support
-
-If you like this project, don't forget to **Star ⭐ this repository**.
-
----
-
-# 📜 License
-
-This project is developed for **educational purposes**.
-
-Feel free to use, modify, and contribute.
-
----
 
 # ❤️ Thank You
 
